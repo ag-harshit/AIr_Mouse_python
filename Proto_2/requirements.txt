@@ -1,0 +1,12 @@
+# Core Machine Vision & Automation
+opencv-python
+pyautogui
+
+# Mac Native Hardware Bridge (Quartz)
+pyobjc-framework-Quartz
+
+# AI Tracking & Math (Specific Versions for Stability)
+mediapipe==0.10.20
+numpy<2.0.0
+
+pygame
